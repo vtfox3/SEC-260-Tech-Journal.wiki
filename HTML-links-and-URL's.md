@@ -6,6 +6,7 @@ Create the following directories using **mkdir**
 */.locations/NewYork  
 */.locations/London  
 */.specials  
+  
 and in each of these create a simple HTML web page  
 
 Once this is done, create absolute links from locations to each of the locations  
