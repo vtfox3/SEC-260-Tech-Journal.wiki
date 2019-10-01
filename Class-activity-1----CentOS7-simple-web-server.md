@@ -25,13 +25,7 @@ Set Network Adapter to Bridged (replicate physical connection unchecked)
 9. Click on Installation Destination, leave it on VMWare Virtual-Automatic partition - click Done
 
 10. Set password(s) & don't forget them  
-  
-  
-  
-  
-  
-  
-    
+
 **Set up Apache/HTTPD** -- ON VM
 1. Run dhclient to request ip address
 
