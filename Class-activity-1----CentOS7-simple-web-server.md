@@ -27,6 +27,11 @@ Set Network Adapter to Bridged (replicate physical connection unchecked)
 10. Set password(s) & don't forget them 
 
 
+
+
+
+
+
 **Set up Apache/HTTPD** -- ON VM
 1. Run dhclient to request ip address
 
