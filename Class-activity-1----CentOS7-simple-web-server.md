@@ -7,3 +7,8 @@
 * Once this is done, right click --> manage --> clone
 * Name original: James-HOST
 * Name clone: James-CA
+
+
+
+
+[[Setting up Apache and HTTP]]
